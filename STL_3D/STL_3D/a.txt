@@ -1,0 +1,5 @@
+SubWCRev: 'E:\svn'
+Last committed at revision 429
+Mixed revision range 304:429
+Local modifications found
+Unversioned items found

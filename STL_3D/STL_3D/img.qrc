@@ -1,0 +1,40 @@
+<RCC>
+    <qresource prefix="/new/prefix1">
+        <file>Image/windows.png</file>
+        <file>Image/console.png</file>
+        <file>Image/load.png</file>
+        <file>Image/begin.png</file>
+        <file>Image/connect.png</file>
+        <file>Image/disconect.png</file>
+        <file>Image/pause.png</file>
+        <file>Image/recovery.png</file>
+        <file>Image/cancle.png</file>
+        <file>Image/slice.png</file>
+        <file>Image/down.png</file>
+        <file>menubarImage/1.png</file>
+        <file>menubarImage/2.png</file>
+        <file>menubarImage/3.png</file>
+        <file>menubarImage/4.png</file>
+        <file>menubarImage/5.png</file>
+        <file>menubarImage/6.png</file>
+        <file>menubarImage/move.png</file>
+        <file>menubarImage/rotate.png</file>
+        <file>menubarImage/scale.png</file>
+        <file>menubarImage/select.png</file>
+        <file>menubarImage/spin.png</file>
+        <file>menubarImage/dropfloor.png</file>
+        <file>menubarImage/reset.png</file>
+        <file>menubarImage/duplicate.png</file>
+        <file>Image/dropdown.png</file>
+        <file>Image/wait2.gif</file>
+        <file>Image/title.ico</file>
+        <file>menubarImage/cener.png</file>
+        <file>menubarImage/droptop.png</file>
+        <file>menubarImage/type_1.png</file>
+        <file>menubarImage/type_2.png</file>
+        <file>menubarImage/type_3.png</file>
+        <file>menubarImage/type_4.png</file>
+        <file>menubarImage/type_5.png</file>
+        <file>menubarImage/type_0.png</file>
+    </qresource>
+</RCC>

@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>Language/c_zh.qm</file>
+        <file>Language/c_en.qm</file>
+    </qresource>
+</RCC>

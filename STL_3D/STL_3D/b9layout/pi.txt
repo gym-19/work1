@@ -1,0 +1,12 @@
+0e661480971539112ba75d9d4d5eba74aa9a4c85 1.修改9-26修改意见
+1d4c3a01381e542c59f690fdce8f80b6d51a9f7b repeate
+7244da282495c3648a0615512b7ee4c116ddedee now can change z high when in support mode
+1422287f6ab0eb28a1207e389ec8912699851469 add default.ini support
+d92b5b44c2e32d979317324c71819fb7d6792372 add texture
+a1e8da9bd89098d86c98f4cb73454d8c0b6b3ce3 add texture
+9335494594648f226849b6d6eec0624672c8cf84 1.添加抗锯齿渲染 2.添加bounding
+2b85274836bae565e536f631a66fee744bbb341a try gmodel render
+ef3ca4befc0a4b63386b21525e6b76e5aaa1d96a change some UI
+8aebf3c810076b1f413b503f86ded1396e066f91 fix UI
+2094144e29b08bf844fd118692a02c8f6b312e4e ““1.添加XYZ标注  2.实现透明和实体绚烂切换
+ba45db2dee83ecfdb81933cd2c0f9cfda8f0534e init commit
